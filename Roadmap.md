@@ -19,41 +19,36 @@ Planning feature freeze: 17.11.2012
     </tr>
     <tr>
         <td>2</td>
-        <td>Create new projects via GUI</td>
-        <td><font color="red">not started</font></td>
-    </tr>
-    <tr>
-        <td>3</td>
         <td>Offer several templates (Plain Vala project, GTK, Clutter, Gstreamer Audio + Video, DBus)</td>
         <td><font color="red">not started</font></td>
     </tr>
     <tr>
-        <td>4</td>
+        <td>3</td>
         <td>Complete compiler error handling</td>
         <td><font color="red">not started</font></td>
     </tr>
     <tr>
-        <td>5</td>
+        <td>4</td>
         <td>Resizable GUI elements</td>
         <td><font color="red">not started</font></td>
     </tr>
     <tr>
-        <td>6</td>
+        <td>5</td>
         <td>Allow hiding symbol browser</td>
         <td><font color="red">not started</font></td>
     </tr>
     <tr>
-        <td>7</td>
+        <td>6</td>
         <td>Allow hiding error list (in an intelligent way, e.g. disappear when all errors are solved and appear after compiling)</td>
         <td><font color="red">not started</font></td>
     </tr>
     <tr>
-        <td>8</td>
+        <td>7</td>
         <td>Multiple independent source file buffers</td>
         <td><font color="red">not started</font></td>
     </tr>
     <tr>
-        <td>9</td>
+        <td>8</td>
         <td>Logo (fully GPL)</td>
         <td><font color="orange">in progress</font></td>
     </tr>
@@ -71,7 +66,7 @@ Planning feature freeze: 17.11.2012
     <tr>
         <td>1</td>
         <td>Autocompletion rules as complete as possible</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="orange">in progress</font></td>
     </tr>
     <tr>
         <td>2</td>
