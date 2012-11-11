@@ -2,6 +2,8 @@ Aims for Valama / Guanako releases
 
 # 1.0
 
+Planning freeze: 17.11.2012
+
 ### Valama
 * Create new projects via GUI
 * Offer several templates (Plain Vala project, GTK, Clutter, Gstreamer Audio + Video, DBus)
