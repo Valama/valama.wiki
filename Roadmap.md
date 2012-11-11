@@ -6,7 +6,7 @@ Planning feature freeze: 17.11.2012
 
 ### Valama
 
-<table width="90%">
+<table width="95%">
     <tr>
         <th width="5"></th>
         <th align="left">Feature</th>
@@ -62,7 +62,7 @@ Planning feature freeze: 17.11.2012
 
 ### Guanako
 
-<table width="90%">
+<table width="95%">
     <tr>
         <th width="5"></th>
         <th align="left">Feature</th>
