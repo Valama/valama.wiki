@@ -2,7 +2,7 @@ Aims for Valama / Guanako releases
 
 # 1.0
 
-Planning feature freeze: 17.11.2012
+Roadmap freeze: 17.11.2012
 
 ### Valama
 
