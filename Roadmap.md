@@ -1,3 +1,5 @@
+Aims for Valama / Guanako releases
+
 # 1.0
 
 ### Valama
