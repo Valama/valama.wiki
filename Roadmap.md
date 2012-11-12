@@ -71,7 +71,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <td>2</td>
         <td>Guanako as a separate library</td>
-        <td><font color="orange">in progress</font></td>
+        <td><font color="red">not started</font></td>
     </tr>
 </table>
 
