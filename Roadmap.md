@@ -52,6 +52,11 @@ Roadmap freeze: 17.11.2012
         <td>Logo (fully GPL)</td>
         <td><font color="orange">in progress</font></td>
     </tr>
+    <tr>
+        <td>9</td>
+        <td>Execute / stop binary from GUI; Show application's terminal output</td>
+        <td><font color="red">not started</font></td>
+    </tr>
 </table>
 
 
