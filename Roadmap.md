@@ -114,4 +114,9 @@ Roadmap freeze: 17.11.2012
         <td>Plugin interface</td>
         <td><font color="red">not started</font></td>
     </tr>
+    <tr>
+        <td>2</td>
+        <td>Autocompletion: Exact type matching (for return types, assignments, parameters, signals, ...)</td>
+        <td><font color="red">not started</font></td>
+    </tr>
 </table>
