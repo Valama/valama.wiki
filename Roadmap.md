@@ -114,8 +114,18 @@ Roadmap freeze: 17.11.2012
         <td>Plugin interface</td>
         <td><font color="red">not started</font></td>
     </tr>
+</table>
+
+### Guanako
+
+<table width="95%">
     <tr>
-        <td>2</td>
+        <th width="5"></th>
+        <th align="left">Feature</th>
+        <th align="left" width="75">Status</th>
+    </tr>
+    <tr>
+        <td>1</td>
         <td>Autocompletion: Exact type matching (for return types, assignments, parameters, signals, ...)</td>
         <td><font color="red">not started</font></td>
     </tr>
