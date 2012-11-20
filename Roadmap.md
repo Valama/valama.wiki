@@ -10,7 +10,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <th width="5"></th>
         <th align="left">Feature</th>
-        <th align="left" width="75">Status</th>
+        <th align="left" width="80">Status</th>
     </tr>
     <tr>
         <td>1</td>
@@ -66,7 +66,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <th width="5"></th>
         <th align="left">Feature</th>
-        <th align="left" width="75">Status</th>
+        <th align="left" width="80">Status</th>
     </tr>
     <tr>
         <td>1</td>
@@ -76,7 +76,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <td>2</td>
         <td>Guanako as a separate library</td>
-        <td><font color="orange">in progress</font></td>
+        <td><font color="blue">almost done</font></td>
     </tr>
 </table>
 
@@ -89,7 +89,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <th width="5"></th>
         <th align="left">Feature</th>
-        <th align="left" width="75">Status</th>
+        <th align="left" width="80">Status</th>
     </tr>
     <tr>
         <td>1</td>
@@ -107,7 +107,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <th width="5"></th>
         <th align="left">Feature</th>
-        <th align="left" width="75">Status</th>
+        <th align="left" width="80">Status</th>
     </tr>
     <tr>
         <td>1</td>
@@ -122,7 +122,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <th width="5"></th>
         <th align="left">Feature</th>
-        <th align="left" width="75">Status</th>
+        <th align="left" width="80">Status</th>
     </tr>
     <tr>
         <td>1</td>
