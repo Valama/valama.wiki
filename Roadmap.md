@@ -50,7 +50,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <td>8</td>
         <td>Logo (fully GPL)</td>
-        <td><font color="orange">in progress</font></td>
+        <td><font color="green">done</font></td>
     </tr>
     <tr>
         <td>9</td>
