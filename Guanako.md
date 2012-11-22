@@ -53,3 +53,33 @@ Helper function that returns all packages the given packages depend on
 
 ### void update_file (Vala.SourceFile file, string? new_content = null)
 If a file has been changed, call this function to update completion info of a given source file. Pass the file's altered content as new_content.
+
+## Separate Installation
+To install Guanako without Valama you only need guanako subdirectory and place cmake directory right into it (and you can use fancy git sparsecheckout (requires git >= 1.7.0)):
+
+    git clone git://github.com/Valama/valama.git
+    cd valama
+    git config core.sparsecheckout true           # only required for sparsecheckout
+    echo cmake >> .git/info/sparse-checkout       # only required for sparsecheckout
+    echo guanako >> .git/info/sparse-checkout     # only required for sparsecheckout
+    cd guanako
+    ln -s ../cmake cmake
+    echo guanako/cmake >> ../.git/info/exclude
+    mkdir build
+    cd build
+    cmake ..
+    make -j2
+
+Then install it with root permissions:
+
+    make install
+
+### Requirements
+ * cmake (>= 2.8)
+ * vala (>= 0.16) (0.18 is recommended)
+ * pkg-config
+ * gobject-2.0
+ * glib-2.0
+ * gee-1.0
+ * libvala-0.18 (>= 0.17) or libvala-0.16 (deprecated)
+ * gtk+-3.0
