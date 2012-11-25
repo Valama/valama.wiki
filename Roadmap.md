@@ -15,7 +15,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <td>1</td>
         <td>Create new projects via GUI</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="green">done</font></td>
     </tr>
     <tr>
         <td>2</td>
