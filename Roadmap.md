@@ -20,7 +20,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <td>2</td>
         <td>Offer several templates (Plain Vala project, GTK, Clutter, Gstreamer Audio + Video, DBus)</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="orange">in progress</font></td>
     </tr>
     <tr>
         <td>3</td>
