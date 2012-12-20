@@ -30,7 +30,7 @@ Roadmap freeze: 17.11.2012
     <tr>
         <td>4</td>
         <td>Resizable GUI elements (Possibly using GDL)</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="orange">in progress</font></td>
     </tr>
     <tr>
         <td>5</td>
