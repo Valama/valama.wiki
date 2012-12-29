@@ -2,7 +2,8 @@ Aims for Valama / Guanako releases
 
 # 1.0
 
-Roadmap freeze: 17.11.2012
+Roadmap freeze: 17.11.2012  
+Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1&page=1&sort=created&state=open)
 
 ### Valama
 
@@ -30,12 +31,12 @@ Roadmap freeze: 17.11.2012
     <tr>
         <td>4</td>
         <td>Resizable GUI elements (Possibly using GDL)</td>
-        <td><font color="orange">in progress</font></td>
+        <td><font color="green">done</font></td>
     </tr>
     <tr>
         <td>5</td>
         <td>Allow hiding symbol browser</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="green">done</font></td>
     </tr>
     <tr>
         <td>6</td>
