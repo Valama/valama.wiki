@@ -46,7 +46,7 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>7</td>
         <td>Multiple independent source file buffers</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="orange">in progress</font></td>
     </tr>
     <tr>
         <td>8</td>
