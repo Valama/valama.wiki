@@ -76,12 +76,12 @@ Then install it with root permissions:
 
 ### Requirements
  * cmake (>= 2.8.5)
- * valac (>= 0.16) (0.18 is recommended)
+ * valac (>= 0.17)
  * pkg-config
  * gobject-2.0
  * glib-2.0
  * gee-1.0 or gee-0.8
- * libvala-0.18 (>= 0.17) or newer libvala or libvala-0.16 (deprecated)
+ * libvala-0.18 (>= 0.17) or newer libvala
  * gtk+-3.0
 
 If you use a newer `libvala` version you eventually have to update `cmake/guanako.cmake` manually.
