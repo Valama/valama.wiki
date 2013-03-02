@@ -26,7 +26,7 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>3</td>
         <td>Complete compiler error handling</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="green">done</font></td>
     </tr>
     <tr>
         <td>4</td>
@@ -56,7 +56,7 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>9</td>
         <td>Execute / stop binary from GUI; Show application's terminal output</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="orange">in progress</font></td>
     </tr>
 </table>
 
@@ -113,6 +113,11 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>1</td>
         <td>Plugin interface</td>
+        <td><font color="red">not started</font></td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Glade integration</td>
         <td><font color="red">not started</font></td>
     </tr>
 </table>
