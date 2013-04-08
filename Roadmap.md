@@ -56,7 +56,7 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>9</td>
         <td>Execute / stop binary from GUI; Show application's terminal output</td>
-        <td><font color="orange">in progress</font></td>
+        <td><font color="green">done</font></td>
     </tr>
 </table>
 
@@ -118,6 +118,11 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>2</td>
         <td>Glade integration</td>
+        <td><font color="red">not started</font></td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Easy refactoring (renaming of objects)</td>
         <td><font color="red">not started</font></td>
     </tr>
 </table>
