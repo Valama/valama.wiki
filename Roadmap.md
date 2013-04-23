@@ -41,7 +41,7 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>6</td>
         <td>Allow hiding error list (in an intelligent way, e.g. disappear when all errors are solved and appear after compiling)</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="darkred">ignore</font></td>
     </tr>
     <tr>
         <td>7</td>
