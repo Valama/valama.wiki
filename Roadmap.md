@@ -83,6 +83,34 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
 
 
 # 1.5
+### Valama
+<table width="95%">
+    <tr>
+        <th width="5"></th>
+        <th align="left">Feature</th>
+        <th align="left" width="80">Status</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Allow manual setting of defines</td>
+        <td><font color="red">not started</font></td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Add GSettings support(Remember window size, allow choosing different fonts etc)</td>
+        <td><font color="red">not started</font></td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Add Code folding</td>
+        <td><font color="red">not started</font></td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Add auto indentation</td>
+        <td><font color="red">not started</font></td>
+    </tr>
+</table>
 
 ### Guanako
 
