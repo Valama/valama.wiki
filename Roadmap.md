@@ -153,6 +153,11 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
         <td>Easy refactoring (renaming of objects)</td>
         <td><font color="red">not started</font></td>
     </tr>
+    <tr>
+        <td>4</td>
+        <td>Valadoc integration</td>
+        <td><font color="red">not started</font></td>
+    </tr>
 </table>
 
 ### Guanako
