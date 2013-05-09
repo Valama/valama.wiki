@@ -34,3 +34,11 @@ make pot_file
 
 ### The context of some strings is not clear ###
 If translation of some strings is difficult because the context is not obvious you are welcome to comment in the [valma.pot](https://github.com/Valama/valama/blob/master/po/valama.pot) file directly using the Github infile comment feature. We will then add a gettext comment to make the string easier to translate.
+
+
+### Some base strings are wrong ###
+If some base strings are misspelled or grammatically wrong or simply doesn't make any sense, please report this issue or make a pull request.
+
+
+### WT?#)%@*$@#!* ????? ###
+Ask the [authors](https://github.com/Valama/valama/blob/master/AUTHORS).
