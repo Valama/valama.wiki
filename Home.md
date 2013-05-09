@@ -2,8 +2,10 @@ Welcome to the Valama wiki!
 
  * Checkout Valama/Guanako Roadmap: [Roadmap](wiki/Roadmap)
 
- * Translation: [Translations](wiki/Translations)
+#### Contribute ####
+ * How to translate: [Translations](wiki/Translations)
  * Writing new templates: [Templates](wiki/Project-Templates)
 
+#### Hacking ####
  * Information on Guanako (auto-completion engine): [Guanako](wiki/Guanako)
  * Source structure: [Structure](wiki/Project-structure)
