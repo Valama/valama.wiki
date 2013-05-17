@@ -72,7 +72,7 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>1</td>
         <td>Autocompletion rules as complete as possible</td>
-        <td><font color="orange">in progress</font></td>
+        <td><font color="green">done</font></td>
     </tr>
     <tr>
         <td>2</td>
@@ -98,7 +98,7 @@ Open milestone issues: [1.0](https://github.com/Valama/valama/issues?milestone=1
     <tr>
         <td>2</td>
         <td>Add GSettings support(Remember window size, allow choosing different fonts etc)</td>
-        <td><font color="red">not started</font></td>
+        <td><font color="orange">in progress</font></td>
     </tr>
     <tr>
         <td>3</td>
