@@ -24,12 +24,12 @@ msgmerge --update --backup=none cc_CC valama.pot
 
 ## Tips ##
 ### Update the catalog template ###
-To update the `valama.pot` file run cmake with the `pot_file` target.
+To update the `valama.pot` file run cmake with the `pot` target.
 ```
 mkdir build
 cd build
 cmake ..
-make pot_file
+make pot
 ```
 
 ### The context of some strings is not clear ###
