@@ -10,7 +10,7 @@ If you don't want to create a Github account to submit or update translations yo
 msginit -l cc_CC
 ```
  3. Translate msgid strings to msgstr strings in the newly created `cc_CC.po` file.
- 4. Add your translation file to git, commit and make a pull request.
+ 4. Add your translation file to git, commit and make a pull request. (You have to push it to your own repository first, so you might want to fork Valama. Otherwise you also can submit a git-format patch.)
 
 ### Update existing translations ###
 
@@ -20,7 +20,7 @@ msginit -l cc_CC
 msgmerge --update --backup=none cc_CC valama.pot
 ```
  3. Translate msgid strings to msgstr strings in the updated `cc_CC.po` file. Remove all fuzzies and commented lines at the end.
- 4. Add your changed translation file to the git index, commit and make a pull request.
+ 4. Add your changed translation file to the git index, commit and make a pull request. (You have to push it to your own repository first, so you might want to fork Valama. Otherwise you also can submit a git-format patch.)
 
 ## Tips ##
 ### Update the catalog template ###
