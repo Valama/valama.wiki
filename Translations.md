@@ -1,6 +1,31 @@
 Valama uses gettext as localization system. See also the [GNU gettext manual](http://www.gnu.org/software/gettext/manual/gettext.html).
 
-If you don't want to create a Github account to submit or update translations you are welcome to send an mail to one of the [authors](https://github.com/Valama/valama/blob/master/AUTHORS) (preferrable with an git-format patch).
+There are basically two recommended ways to contribute translations:
+ 1. [Transifex](Translations#transifex)
+ 2. [Github](Translations#github)
+
+If you don't want to create a Transifex or Github account to submit or update translations you are welcome to send mail to Dominique Lasserre (see the [authors](https://github.com/Valama/valama/blob/master/AUTHORS)) (preferable with a [git-format-patch](https://www.kernel.org/pub/software/scm/git/docs/git-format-patch.html)). Follow [Github](Translations#github) instructions but instead of proposing a pull request send your po file or your commit (with git-format-patch).
+
+
+## Transifex ##
+
+### Submit new translations ###
+
+ 1. Visit Transifex [project page](https://www.transifex.com/projects/p/valama) (and login).
+ 2. Click on "Create language" and follow instructions (select language and select coordinator - either you or [Lasall](https://www.transifex.com/accounts/profile/Lasall))
+ 3. Go back to "Overview", select language resource "po/valama.pot" and start translation with "Translate now".
+
+See also Transifex documentation: [Transifex Helpdesk - Translators](http://support.transifex.com/customer/portal/topics/414107-translators/articles)
+
+### Update existing translations ###
+
+ 1. Visit Transifex [project page](https://www.transifex.com/projects/p/valama) (and login).
+ 2. Select your language.
+ 3. Select language resource "po/valama.pot" and start translation with "Translate now".
+
+See also Transifex documentation: [Transifex Helpdesk - Translators](http://support.transifex.com/customer/portal/topics/414107-translators/articles)
+
+## Github ##
 
 ### Submit new translations ###
 
@@ -41,4 +66,4 @@ If some base strings are misspelled or grammatically wrong or simply doesn't mak
 
 
 ### WT?#)%@*$@#!* ????? ###
-Ask the [authors](https://github.com/Valama/valama/blob/master/AUTHORS).
+Ask the [authors](https://github.com/Valama/valama/blob/master/AUTHORS) or drop in on IRC channel [#valama](http://webchat.freenode.net/?channels=#valama) on freenode.
