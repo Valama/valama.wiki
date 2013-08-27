@@ -25,6 +25,42 @@ See also Transifex documentation: [Transifex Helpdesk - Translators](http://supp
 
 See also Transifex documentation: [Transifex Helpdesk - Translators](http://support.transifex.com/customer/portal/topics/414107-translators/articles)
 
+### Repository integration (developers only) ###
+
+Install transifex-client (which uses configuration file [.tx/config](https://github.com/Valama/valama/blob/master/.tx/config) in source directory).
+
+#### Merge translations ####
+
+ 1. Update all translation files from Transifex by running following command somewhere in source tree:
+```
+tx pull -f -a --disable-overwrite
+```
+ 2. Merge translations (bash command executed from root of source directory):
+```
+for pofile in po/*.po.new; do \
+  msgmerge -C $pofile ${pofile%.new} po/valama.pot -o ${pofile%.new} \
+done
+```
+ 3. Clean temporary files:
+```
+rm po/*.po.new
+```
+
+#### Push changed valama.pot ####
+
+```
+tx push -s
+```
+
+#### Push changed po file ####
+
+ 1. First merge related translation file on Transifex to avoid losing translations. Follow [Merge translations](Translations#merge-translations) but additionally use `-l cc_CC` switch where `cc_CC` is your language, e.g. `en` or `en_GB`.
+ 2. Push updated translation file:
+```
+tx push -l cc_CC
+```
+
+
 ## Github ##
 
 ### Submit new translations ###
