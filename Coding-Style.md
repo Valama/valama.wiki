@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 _"Code is read much more often than it is written"_ (Guido Van Rossum)
 
 A consistent programming style helps to read and understand code much more easily. Following sections define the style by source language. Please ask on [#valama](http://webchat.freenode.net/?channels=#valama) if unsure.
