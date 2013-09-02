@@ -4,9 +4,6 @@ A consistent programming style helps to read and understand code much more easil
 
 These guidelines are never finished so please report any missing or ambiguous items.
 
-* auto-gen TOC:
-{:toc}
-
 ### General ###
 #### Length of source lines ####
 The soft-limit is 79 characters, the hard limit is 119 characters (without newline).
