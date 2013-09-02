@@ -5,8 +5,8 @@ Welcome to the Valama wiki!
 #### Contribute ####
  * How to translate: [Translations](wiki/Translations)
  * Writing new templates: [Templates](wiki/Project-Templates)
- * Coding style guidelines: [Coding style](wiki/Coding-Style)
 
 #### Hacking ####
+ * Coding style guidelines: [Coding style](wiki/Coding-Style)
  * Information on Guanako (auto-completion engine): [Guanako](wiki/Guanako)
  * Source structure: [Structure](wiki/Project-structure)
