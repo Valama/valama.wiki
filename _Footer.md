@@ -1,1 +1,1 @@
-_Next gen Vala IDE_
+_Valama - next gen Vala IDE_
