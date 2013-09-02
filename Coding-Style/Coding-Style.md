@@ -237,10 +237,10 @@ endfunction()
 ```
 
 #### Braces and whitespaces ####
-There is no whitespace before all kind of braces. See example [above](Coding-Style#Indentation-1).
+There is no whitespace before all kind of braces. See example [[above|Coding-style#Indentation-1].
 
 #### Middle/ending tags ####
-Middle (`else`/`elseif`) or ending (`enfunction`/`endif`/`endforeach` etc.) tags don't include start tag content. See example [above](Coding-Style#Indentation-1).
+Middle (`else`/`elseif`) or ending (`enfunction`/`endif`/`endforeach` etc.) tags don't include start tag content. See example [[above|Coding-style#Indentation-1]].
 
 #### Naming conventions ####
  * Options are written UPPER_CASE.

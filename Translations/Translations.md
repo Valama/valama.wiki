@@ -1,8 +1,8 @@
 Valama uses gettext as localization system. See also the [GNU gettext manual](http://www.gnu.org/software/gettext/manual/gettext.html).
 
 There are basically two recommended ways to contribute translations:
- 1. [Transifex](Translations#transifex)
- 2. [Github](Translations#github)
+ 1. [[Transifex|Translations#Transifex]]
+ 2. [[Github|Translations#Github]]
 
 If you don't want to create a Transifex or Github account to submit or update translations you are welcome to send mail to Dominique Lasserre (see the [authors](https://github.com/Valama/valama/blob/master/AUTHORS)) (preferable with a [git-format-patch](https://www.kernel.org/pub/software/scm/git/docs/git-format-patch.html)). Follow [Github](Translations#github) instructions but instead of proposing a pull request send your po file or your commit (with git-format-patch).
 
@@ -54,7 +54,7 @@ tx push -s
 
 #### Push changed po file ####
 
- 1. First merge related translation file on Transifex to avoid losing translations. Follow [Merge translations](Translations#merge-translations) but additionally use `-l cc_CC` switch where `cc_CC` is your language, e.g. `en` or `en_GB`.
+ 1. First merge related translation file on Transifex to avoid losing translations. Follow [[Merge translations|Translations#merge-translations]] but additionally use `-l cc_CC` switch where `cc_CC` is your language, e.g. `en` or `en_GB`.
  2. Push updated translation file:
 ```
 tx push -l cc_CC

@@ -1,12 +1,12 @@
 Welcome to the Valama wiki!
 
- * Checkout Valama/Guanako Roadmap: [Roadmap](wiki/Roadmap)
+ * Checkout Valama/Guanako Roadmap: [[Roadmap]]
 
 #### Contribute ####
- * How to translate: [Translations](wiki/Translations)
- * Writing new templates: [Templates](wiki/Project-Templates)
+ * How to translate: [[Translations]]
+ * Writing new templates: [[Templates|Project-Templates]]
 
 #### Hacking ####
- * Coding style guidelines: [Coding style](wiki/Coding-Style)
- * Information on Guanako (auto-completion engine): [Guanako](wiki/Guanako)
- * Source structure: [Structure](wiki/Project-structure)
+ * Coding style guidelines: [[Coding style|Coding-Style]
+ * Information on Guanako (auto-completion engine): [[Guanako]]
+ * Source structure: [[Structure|Project-structure]
