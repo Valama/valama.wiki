@@ -1,8 +1,11 @@
-_"Code is much more often read than written"_ (Guido Van Rossum)
+_"Code is read much more often than it is written"_ (Guido Van Rossum)
 
 A consistent programming style helps to read and understand code much more easily. Following sections define the style by source language. Please ask on [#valama](http://webchat.freenode.net/?channels=#valama) if unsure.
 
 These guidelines are never finished so please report any missing or ambiguous items.
+
+* auto-gen TOC:
+{:toc}
 
 ### General ###
 #### Length of source lines ####
@@ -358,5 +361,6 @@ Use following footer:
 ```
 
 
-### XML (.xml, .info) ###
-TBA
+### XML (.xml, .info, .vlp) ###
+#### Indentation ####
+One indentation level is 2 spaces for `.xml` files and 4 spaces for `.info` files and one tab for `.vlp` files.
