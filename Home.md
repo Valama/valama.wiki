@@ -7,6 +7,6 @@ Welcome to the Valama wiki!
  * Writing new templates: [[Templates|Project-Templates]]
 
 #### Hacking ####
- * Coding style guidelines: [[Coding style|Coding-Style]
+ * Coding style guidelines: [[Coding style|Coding-Style]]
  * Information on Guanako (auto-completion engine): [[Guanako]]
- * Source structure: [[Structure|Project-structure]
+ * Source structure: [[Structure|Project-structure]]
