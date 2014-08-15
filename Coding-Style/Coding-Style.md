@@ -237,7 +237,7 @@ endfunction()
 ```
 
 #### Braces and whitespaces ####
-There is no whitespace before all kind of braces. See example [[above|Coding-style#Indentation-1].
+There is no whitespace before all kind of braces. See example [[above|Coding-style#indentation-1]].
 
 #### Middle/ending tags ####
 Middle (`else`/`elseif`) or ending (`enfunction`/`endif`/`endforeach` etc.) tags don't include start tag content. See example [[above|Coding-style#Indentation-1]].
@@ -303,7 +303,7 @@ function(some_function)
     endif()
   endif()
   foreach(args ${ARGS_ARG_WITH_MULTIPLE_ARGS} ${ARGS_SECOND})
-    message ("mult args: ${args})  #TODO: actual implementation
+    message ("mult args: ${args}")  #TODO: actual implementation
   endforeach()
 endfunction()
 ```
