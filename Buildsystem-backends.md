@@ -27,6 +27,8 @@ The build process must include
 * copying all referenced data files to subdirectories of the build directory according to the data members, set build directory macros accordingly (`-X -DDATADIRNAME DATADIR` for valac)
 * compiling and including all referenced gresources
 
+In contrast to exporting, avoid duplicating files for building (e.g. use the original source files).
+
 ### Helper
 
 You can use the _Helper_ class to take over some common work:
